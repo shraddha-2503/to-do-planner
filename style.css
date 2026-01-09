@@ -1,0 +1,181 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #bce3fc);
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+/* Container */
+.container {
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* Title */
+.title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.title img {
+    width: 55px;
+}
+
+.title h1 {
+    margin: 0;
+    color: #060606;
+}
+
+/* Day boxes */
+.days-wrapper {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.day-box {
+    width: 300px;
+    min-height: 480px;
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+/* Date section */
+.date-section {
+    text-align: center;
+    margin-bottom: 14px;
+}
+
+.date-section input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #79bbf4;
+}
+
+.day-name {
+    margin-top: 6px;
+    font-weight: 600;
+    color: #1e3a5f;
+}
+
+/* Add task */
+.add-task {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.add-task input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #0e5694;
+}
+
+.add-task button {
+    background: #3c8cdc;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: white;
+    cursor: pointer;
+}
+
+.add-task button:hover {
+    background: #5aa6e8;
+}
+
+/* Task list */
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex: 1;
+}
+
+.task-item {
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+.task-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.task-text.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* ICONS ONLY (NO BLOCKS) */
+.task-actions button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    margin-left: 6px;
+    color: #2c5fa8;
+}
+
+.task-actions button:hover {
+    transform: scale(1.15);
+    color: #1e3a8a;
+}
+
+/* Subtasks */
+.subtask-list {
+    margin-left: 26px;
+    margin-top: 6px;
+}
+
+.subtask {
+    font-size: 13px;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .days-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* ===============================
+   HOVER EFFECT FOR EACH DAY BLOCK
+================================ */
+.day-box {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.day-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.18);
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My To-Do Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="title">
+        <img src="images/todo.jpeg" alt="Planner Icon">
+        <h1>My To-Do Planner</h1>
+    </div>
+
+    <div class="days-wrapper">
+
+        <!-- DAY BOX 1 -->
+        <div class="day-box">
+            <div class="date-section">
+                <input type="date" onchange="setDay(this)">
+                <div class="day-name"></div>
+            </div>
+
+            <div class="add-task">
+                <input type="text" placeholder="Add task">
+                <button onclick="addTask(this)">＋</button>
+            </div>
+
+            <ul class="task-list"></ul>
+        </div>
+
+        <!-- DAY BOX 2 -->
+        <div class="day-box">
+            <div class="date-section">
+                <input type="date" onchange="setDay(this)">
+                <div class="day-name"></div>
+            </div>
+
+            <div class="add-task">
+                <input type="text" placeholder="Add task">
+                <button onclick="addTask(this)">＋</button>
+            </div>
+
+            <ul class="task-list"></ul>
+        </div>
+
+        <!-- DAY BOX 3 -->
+        <div class="day-box">
+            <div class="date-section">
+                <input type="date" onchange="setDay(this)">
+                <div class="day-name"></div>
+            </div>
+
+            <div class="add-task">
+                <input type="text" placeholder="Add task">
+                <button onclick="addTask(this)">＋</button>
+            </div>
+
+            <ul class="task-list"></ul>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
